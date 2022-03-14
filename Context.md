@@ -10,10 +10,10 @@ Text = str
 ```
 
 ### GetPlayersFromString
-Arguments: Player (Object), String (String)
-Returns a list of players indicated by the string.
-EG: "me", "others", "all", "alex"
-Returns a table of results, regardless of the amount.
+Arguments: Player (Object), String (String)<br>
+Returns a list of players indicated by the string.<br>
+EG: "me", "others", "all", "alex"<br>
+Returns a table of results, regardless of the amount.<br>
 
 ### SetCameraObj
 Arguments: Player (Object), Object (Object)
