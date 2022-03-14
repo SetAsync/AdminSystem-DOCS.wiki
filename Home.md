@@ -19,23 +19,23 @@ Example Command:
 };
 ```
 
-**Name [str]**
+**Name [str]**<br>
 The string name for the command.
 
-**Aliases [table [str]]**
+**Aliases [table [str]]**<br>
 A table of aliases for the command, alternative keywords that may be used to execute the command.
 
-**MinimumRank [number]**
+**MinimumRank [number]**<br>
 The smallest rank needed to use the command.
 
-**CommandFunction [function(X)]**
-A function that will be called to execute the command, "X" will be passed.
-View the documentation for "X" (Context) here:
-https://github.com/SetAsync/AdminSystem-DOCS/wiki/Context
+**CommandFunction [function(X)]**<br>
+A function that will be called to execute the command, "X" will be passed.<br>
+View the documentation for "X" (Context) here:<br>
+https://github.com/SetAsync/AdminSystem-DOCS/wiki/Context<br>
 
-**Unauthorised [function(Player)]**
-A function that will be called if the player's rank does not meet MinimumRank.
-If you do not provide this Unauthorized parameter, the default one will be used as seen in the following extract:
+**Unauthorised [function(Player)]**<br>
+A function that will be called if the player's rank does not meet MinimumRank.<br>
+If you do not provide this Unauthorized parameter, the default one will be used as seen in the following extract:<br>
 ```lua
 local function Unauthorised(Player)
 	game.ReplicatedStorage:WaitForChild("Events").Notification:FireClient(Player,{
