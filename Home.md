@@ -31,6 +31,7 @@ The smallest rank needed to use the command.
 **CommandFunction [function(X)]**
 A function that will be called to execute the command, "X" will be passed.
 View the documentation for "X" (Context) here:
+https://github.com/SetAsync/AdminSystem-DOCS/wiki/Context
 
 **Unauthorised [function(Player)]**
 A function that will be called if the player's rank does not meet MinimumRank.
